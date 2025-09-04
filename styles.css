@@ -37,7 +37,6 @@ header {
 
 .show {
   display: flex;
-  flex-direction: column;
 }
 
 /* HEADER styling mobile L or less */
